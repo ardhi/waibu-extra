@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-02
+
+- [2.6.1] Bug fix in `beforeBuildPage` hook
+
 ## 2026-11-22
 
 - [2.6.0] Add `slugify` package
